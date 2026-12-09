@@ -1,10 +1,17 @@
 # UUtzinger_ELVH
 
-Arduino driver for the Amphenol All Sensors ELVH pressure sensor family with an I²C output. It reads compensated pressure and internal sensor temperature through the Arduino `Wire` library. It supports the six standard I²C address options, four transfer functions and the calibrated endpoints of differential, gage and absolute sensors. ELVH parts ordered with an SPI or analog output need their corresponding interface.
+<table>
+  <tr>
+    <td><img src="assets/ELVH.png" alt="ELVH pressure sensors" width="320"></td>
+    <td>Arduino driver for the Amphenol All Sensors ELVH pressure sensor family with an I²C output. It reads compensated pressure and internal sensor temperature through the Arduino <code>Wire</code> library. It supports the six standard I²C address options, four transfer functions and the calibrated endpoints of differential, gage and absolute sensors. ELVH parts ordered with an SPI or analog output need their corresponding interface.</td>
+  </tr>
+</table>
 
 ## Installation
 
-Clone this repository into the `libraries` directory of your Arduino sketchbook. Open **File → Examples → UUtzinger_ELVH → BasicReadingsI2C** in the Arduino IDE. The library depends only on Arduino Wire. [Example sketch](examples/BasicReadingsI2C/BasicReadingsI2C.ino)
+Clone this repository into the `libraries` directory of your Arduino sketchbook. Open **File → Examples → UUtzinger_ELVH → BasicReadingsI2C** in the Arduino IDE. The library depends only on Arduino Wire.
+
+[Example sketch](examples/BasicReadingsI2C/BasicReadingsI2C.ino)
 
 ## Wiring and setup
 
